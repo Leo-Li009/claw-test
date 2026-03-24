@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+*.env
+*.key
+auth-profiles.json
+
+# OpenClaw internal
+agents/
+sessions/
+media/
+
+# OS
+.DS_Store
+
+# Temp
+*.tmp
+*.bak
+
